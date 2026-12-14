@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+complete-history-studio/bin/
+*_final.mp4
+frames/
+stills/
